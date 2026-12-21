@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-neural-network-simulation-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D neural network simulation theme directory — SigmaOS component
 
 ## Component contract
 
