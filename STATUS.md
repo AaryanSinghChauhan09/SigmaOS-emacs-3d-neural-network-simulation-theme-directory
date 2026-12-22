@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Emacs 3D neural network simulation theme directory — SigmaOS component
+- **Description:** Emacs 3D neural network simulation theme directory — asset-registry scaffold; theme content implementation pending
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-emacs-3d-neural-network-simulation-theme-directory` · Version `0.1.0` · Kind `text_editor` · Category `Text Editors`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

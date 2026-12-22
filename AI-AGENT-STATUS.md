@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-emacs-3d-neural-network-simulation-theme-directory
-- **Description:** Emacs 3D neural network simulation theme directory — SigmaOS component
+- **Description:** Emacs 3D neural network simulation theme directory — asset-registry scaffold; theme content implementation pending
 - **Implementation:** Rust — 3 source file(s), ~349 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
