@@ -4,7 +4,7 @@ Emacs 3D neural network simulation theme directory — SigmaOS component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-neural-network-simulation-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
