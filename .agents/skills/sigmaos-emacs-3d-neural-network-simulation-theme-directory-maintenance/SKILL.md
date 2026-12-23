@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-emacs-3d-neural-network-simulation-th
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-emacs-3d-neural-network-simulation-theme-directory" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
